@@ -1,6 +1,6 @@
 # EddyAbyssalOverturning
 
-Model output and MATLAB scripts for Figures 2–4 of H. Wei, A. L. Stewart, J. C. McWilliams, P. Damien and J. Molemaker, *Eddy-Structured Abyssal Overturning and Diapycnal Flux near the Seafloor*.
+Model output and MATLAB scripts for Figures 2–4 of H. Wei, A. L. Stewart, J. C. McWilliams, P. Damien and J. Molemaker, *Eddy-Structured Overturning and Diapycnal Flux over Abyssal Slopes*.
 
 ## Usage
 
